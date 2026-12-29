@@ -74,6 +74,12 @@ Explore selected builds across local-first assistants, applied machine learning,
 
 A local-first Python desktop assistant with Urdu/English voice and text interaction, intent routing, research, productivity tools and a browser-based command dashboard. Its documented stack includes FastAPI, scikit-learn, TF-IDF, Logistic Regression and optional local LLM integration.
 
+<p>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python">
+<img src="https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white" alt="FastAPI">
+<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white" alt="scikit-learn">
+</p>
+
 <a href="https://github.com/Farhanillahiclass/gyrus-ai-agent"><img src="https://img.shields.io/badge/Source%20Code-181717?style=flat&logo=github&logoColor=white" alt="GYRUS source code"></a>
 <a href="https://youtu.be/VoCrIiGrgeU"><img src="https://img.shields.io/badge/Watch-Demo-red?style=flat&logo=youtube&logoColor=white" alt="GYRUS demo"></a>
 
@@ -85,6 +91,13 @@ A local-first Python desktop assistant with Urdu/English voice and text interact
 <img width="100%" src="https://raw.githubusercontent.com/Farhanillahiclass/Farhanillahiclass/main/assets/illi-workflow.svg" alt="Animated ILLI flow: user command, voice or GUI, system utility" />
 
 A local-first Python assistant with a Flask dashboard, productivity tools, system monitoring, OpenCV vision support and optional YOLO26n object/person detection.
+
+<p>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python">
+<img src="https://img.shields.io/badge/Flask-000000?style=flat&logo=flask&logoColor=white" alt="Flask">
+<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat&logo=opencv&logoColor=white" alt="OpenCV">
+<img src="https://img.shields.io/badge/YOLO26n-111F68?style=flat&logo=ultralytics&logoColor=white" alt="Ultralytics YOLO26n">
+</p>
 
 <a href="https://github.com/Farhanillahiclass/illi-ai-assistant"><img src="https://img.shields.io/badge/Source%20Code-181717?style=flat&logo=github&logoColor=white" alt="ILLI source code"></a>
 <a href="https://youtu.be/vnCPb6D8FA0"><img src="https://img.shields.io/badge/Watch-Demo-red?style=flat&logo=youtube&logoColor=white" alt="ILLI demo"></a>
