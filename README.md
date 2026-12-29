@@ -72,7 +72,7 @@ Explore selected builds across local-first assistants, applied machine learning,
 
 <img width="100%" src="https://raw.githubusercontent.com/Farhanillahiclass/Farhanillahiclass/main/assets/gyrus-workflow.svg" alt="Animated GYRUS flow: voice or text input, intent routing, assistant action" />
 
-A Python-based assistant exploring voice and text interaction, desktop workflows, research, and productivity tools.
+A local-first Python desktop assistant with Urdu/English voice and text interaction, intent routing, research, productivity tools and a browser-based command dashboard. Its documented stack includes FastAPI, scikit-learn, TF-IDF, Logistic Regression and optional local LLM integration.
 
 <a href="https://github.com/Farhanillahiclass/gyrus-ai-agent"><img src="https://img.shields.io/badge/Source%20Code-181717?style=flat&logo=github&logoColor=white" alt="GYRUS source code"></a>
 <a href="https://youtu.be/VoCrIiGrgeU"><img src="https://img.shields.io/badge/Watch-Demo-red?style=flat&logo=youtube&logoColor=white" alt="GYRUS demo"></a>
@@ -84,41 +84,10 @@ A Python-based assistant exploring voice and text interaction, desktop workflows
 
 <img width="100%" src="https://raw.githubusercontent.com/Farhanillahiclass/Farhanillahiclass/main/assets/illi-workflow.svg" alt="Animated ILLI flow: user command, voice or GUI, system utility" />
 
-A Windows-focused Python assistant with a futuristic desktop interface, voice interaction, and system utility workflows.
+A local-first Python assistant with a Flask dashboard, productivity tools, system monitoring, OpenCV vision support and optional YOLO26n object/person detection.
 
 <a href="https://github.com/Farhanillahiclass/illi-ai-assistant"><img src="https://img.shields.io/badge/Source%20Code-181717?style=flat&logo=github&logoColor=white" alt="ILLI source code"></a>
 <a href="https://youtu.be/vnCPb6D8FA0"><img src="https://img.shields.io/badge/Watch-Demo-red?style=flat&logo=youtube&logoColor=white" alt="ILLI demo"></a>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-<h3>♿ NOORIX AI — Accessibility Research Prototype</h3>
-
-<img width="100%" src="https://raw.githubusercontent.com/Farhanillahiclass/NOORIX-AI/main/docs/assets/noorix-overview.svg" alt="NOORIX AI accessibility research prototype" />
-
-An offline-first collaborative research prototype for camera-based assistance. Its documented stack includes **YOLO26n ONNX object detection, OpenCV, Tesseract OCR, and local speech components**. Recognition output is experimental and is not safety-critical navigation guidance.
-
-<p>
-<a href="https://github.com/Farhanillahiclass/NOORIX-AI"><img src="https://img.shields.io/badge/Source%20Repository-181717?style=flat&logo=github&logoColor=white" alt="NOORIX AI repository"></a>
-<a href="https://img.shields.io/badge/YOLO26n-Ultralytics-111F68?style=flat&logo=ultralytics&logoColor=white"><img src="https://img.shields.io/badge/YOLO26n-Ultralytics-111F68?style=flat&logo=ultralytics&logoColor=white" alt="Ultralytics YOLO26n"></a>
-<a href="https://opencv.org/"><img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat&logo=opencv&logoColor=white" alt="OpenCV"></a>
-<a href="https://github.com/tesseract-ocr/tesseract"><img src="https://img.shields.io/badge/Tesseract%20OCR-4285F4?style=flat&logo=tesseract&logoColor=white" alt="Tesseract OCR"></a>
-<a href="https://onnx.ai/"><img src="https://img.shields.io/badge/ONNX-005CED?style=flat&logo=onnx&logoColor=white" alt="ONNX"></a>
-</p>
-
-<sub>Collaborative project; contributions are described in the project repository.</sub>
-
-</td>
-<td width="50%" valign="top">
-
-<h3>🧠 GYRUS — AI Agent</h3>
-
-A local-first Python desktop assistant with Urdu/English voice and text interaction, intent routing, research, productivity tools and a browser-based command dashboard. Its documented stack includes Python, FastAPI, scikit-learn, TF-IDF, Logistic Regression and optional local LLM integration.
-
-<a href="https://github.com/Farhanillahiclass/gyrus-ai-agent"><img src="https://img.shields.io/badge/Source%20Code-181717?style=flat&logo=github&logoColor=white" alt="GYRUS source code"></a>
-<a href="https://youtu.be/VoCrIiGrgeU"><img src="https://img.shields.io/badge/Watch-Demo-red?style=flat&logo=youtube&logoColor=white" alt="GYRUS demo"></a>
 
 </td>
 </tr>
@@ -178,6 +147,18 @@ A published Python package for a local-first AI assistant concept, including a T
 </td>
 </tr>
 </table>
+
+## ♿ NOORIX AI — Accessibility Research Prototype
+
+<p align="center">
+<a href="https://github.com/Farhanillahiclass/NOORIX-AI"><img src="https://img.shields.io/badge/Explore-NOORIX%20AI-181717?style=for-the-badge&logo=github&logoColor=white" alt="NOORIX AI repository"></a>
+<img src="https://img.shields.io/badge/YOLO26n-Ultralytics-111F68?style=for-the-badge&logo=ultralytics&logoColor=white" alt="Ultralytics YOLO26n">
+<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV">
+<img src="https://img.shields.io/badge/Tesseract%20OCR-4285F4?style=for-the-badge&logo=tesseract&logoColor=white" alt="Tesseract OCR">
+<img src="https://img.shields.io/badge/ONNX-005CED?style=for-the-badge&logo=onnx&logoColor=white" alt="ONNX">
+</p>
+
+An offline-first collaborative research prototype for camera-based accessibility assistance. The repository documents YOLO26n ONNX object detection, OpenCV image processing, printed-text OCR and local speech components. Recognition output remains experimental and is not intended for safety-critical navigation.
 
 ## 🧰 Technologies & Learning Areas
 
