@@ -13,6 +13,8 @@
 <a href="https://www.kaggle.com/muhammadfarhanmrs"><img src="https://img.shields.io/badge/Kaggle-Explore%20Projects-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle"></a>
 <a href="https://www.youtube.com/@FarhanMRSDeveloper"><img src="https://img.shields.io/badge/YouTube-Watch%20Demos-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"></a>
 <a href="https://github.com/Farhanillahiclass"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
+<a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-lab"><img src="https://img.shields.io/badge/Explore-AI%20Engineering%20Lab-0891B2?style=for-the-badge&logo=github&logoColor=white" alt="Explore AI Engineering Lab"></a>
+<a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-lab/stargazers"><img src="https://img.shields.io/github/stars/Farhanillahiclass/farhan-ai-engineering-lab?style=for-the-badge&logo=github&logoColor=white&label=Star%20the%20Lab&color=E3B341" alt="Star AI Engineering Lab"></a>
 <a href="https://mrsplatform.tech/"><img src="https://img.shields.io/badge/MRS%20Platform-Official%20Website-0F766E?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Official MRS Platform website"></a>
 </p>
 
@@ -52,6 +54,8 @@ I'm Muhammad Farhan, an **AI/ML student focused on practical AI, workflow automa
 
 ## 🚀 Featured Projects
 
+Explore selected builds across local-first assistants, applied machine learning, workflow automation and computer vision. Each project is maintained in its own repository.
+
 <div align="center">
 
 <img width="100%" src="https://raw.githubusercontent.com/Farhanillahiclass/Farhanillahiclass/main/assets/featured-projects-animation.svg" alt="Animated visualization of GYRUS, ILLI, Phishing URL Detector, FlowForge-AI, galaxy classification and illi-ai-professional project workflows" />
@@ -84,6 +88,37 @@ A Windows-focused Python assistant with a futuristic desktop interface, voice in
 
 <a href="https://github.com/Farhanillahiclass/illi-ai-assistant"><img src="https://img.shields.io/badge/Source%20Code-181717?style=flat&logo=github&logoColor=white" alt="ILLI source code"></a>
 <a href="https://youtu.be/vnCPb6D8FA0"><img src="https://img.shields.io/badge/Watch-Demo-red?style=flat&logo=youtube&logoColor=white" alt="ILLI demo"></a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<h3>♿ NOORIX AI — Accessibility Research Prototype</h3>
+
+<img width="100%" src="https://raw.githubusercontent.com/Farhanillahiclass/NOORIX-AI/main/docs/assets/noorix-overview.svg" alt="NOORIX AI accessibility research prototype" />
+
+An offline-first collaborative research prototype for camera-based assistance. Its documented stack includes **YOLO26n ONNX object detection, OpenCV, Tesseract OCR, and local speech components**. Recognition output is experimental and is not safety-critical navigation guidance.
+
+<p>
+<a href="https://github.com/Farhanillahiclass/NOORIX-AI"><img src="https://img.shields.io/badge/Source%20Repository-181717?style=flat&logo=github&logoColor=white" alt="NOORIX AI repository"></a>
+<a href="https://img.shields.io/badge/YOLO26n-Ultralytics-111F68?style=flat&logo=ultralytics&logoColor=white"><img src="https://img.shields.io/badge/YOLO26n-Ultralytics-111F68?style=flat&logo=ultralytics&logoColor=white" alt="Ultralytics YOLO26n"></a>
+<a href="https://opencv.org/"><img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat&logo=opencv&logoColor=white" alt="OpenCV"></a>
+<a href="https://github.com/tesseract-ocr/tesseract"><img src="https://img.shields.io/badge/Tesseract%20OCR-4285F4?style=flat&logo=tesseract&logoColor=white" alt="Tesseract OCR"></a>
+<a href="https://onnx.ai/"><img src="https://img.shields.io/badge/ONNX-005CED?style=flat&logo=onnx&logoColor=white" alt="ONNX"></a>
+</p>
+
+<sub>Collaborative project; contributions are described in the project repository.</sub>
+
+</td>
+<td width="50%" valign="top">
+
+<h3>🧠 GYRUS — AI Agent</h3>
+
+A local-first Python desktop assistant with Urdu/English voice and text interaction, intent routing, research, productivity tools and a browser-based command dashboard. Its documented stack includes Python, FastAPI, scikit-learn, TF-IDF, Logistic Regression and optional local LLM integration.
+
+<a href="https://github.com/Farhanillahiclass/gyrus-ai-agent"><img src="https://img.shields.io/badge/Source%20Code-181717?style=flat&logo=github&logoColor=white" alt="GYRUS source code"></a>
+<a href="https://youtu.be/VoCrIiGrgeU"><img src="https://img.shields.io/badge/Watch-Demo-red?style=flat&logo=youtube&logoColor=white" alt="GYRUS demo"></a>
 
 </td>
 </tr>
@@ -154,8 +189,11 @@ A published Python package for a local-first AI assistant concept, including a T
 
 <img src="https://img.shields.io/badge/Machine%20Learning-6B7280?style=for-the-badge" alt="Machine Learning">
 <img src="https://img.shields.io/badge/AI%20Agents-155E75?style=for-the-badge" alt="AI Agents">
-<img src="https://img.shields.io/badge/Workflow%20Automation-7C3AED?style=for-the-badge" alt="Workflow Automation">
-<img src="https://img.shields.io/badge/Computer%20Vision-0F766E?style=for-the-badge" alt="Computer Vision">
+<img src="https://img.shields.io/badge/Workflow%20Automation-7C3AED?style=for-the-badge&logo=n8n&logoColor=white" alt="Workflow Automation">
+<img src="https://img.shields.io/badge/Computer%20Vision-0F766E?style=for-the-badge&logo=opencv&logoColor=white" alt="Computer Vision">
+<img src="https://img.shields.io/badge/YOLO26n-111F68?style=for-the-badge&logo=ultralytics&logoColor=white" alt="Ultralytics YOLO26n">
+<img src="https://img.shields.io/badge/ONNX-005CED?style=for-the-badge&logo=onnx&logoColor=white" alt="ONNX">
+<img src="https://img.shields.io/badge/Tesseract%20OCR-4285F4?style=for-the-badge&logo=tesseract&logoColor=white" alt="Tesseract OCR">
 
 </div>
 
