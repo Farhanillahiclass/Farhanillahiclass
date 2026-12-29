@@ -60,6 +60,26 @@ Explore selected builds across local-first assistants, applied machine learning,
 
 <div align="center">
 
+<a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-lab">
+  <img width="100%" src="https://raw.githubusercontent.com/Farhanillahiclass/farhan-ai-engineering-lab/main/assets/portfolio-hero.svg" alt="AI Engineering Collection — projects, machine learning and n8n workflow automation">
+</a>
+
+<h3>🏛️ AI Engineering Collection</h3>
+
+<p>A central, documented library of practical software, AI/ML experiments, Python projects and reusable n8n workflow designs.</p>
+
+<a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-lab/tree/main/projects"><img src="https://img.shields.io/badge/17-Project%20Snapshots-2563EB?style=for-the-badge" alt="17 project snapshots"></a>
+<a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-lab/tree/main/workflows"><img src="https://img.shields.io/badge/17-n8n%20Workflow%20Exports-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="17 n8n workflow exports"></a>
+<a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-lab#independent-projects"><img src="https://img.shields.io/badge/5-Independent%20Public%20Projects-0F766E?style=for-the-badge" alt="5 independent public projects"></a>
+
+<p><a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-lab"><strong>Open the Collection →</strong></a> · <a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-lab/blob/main/projects/README.md">Project Index</a> · <a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-lab/blob/main/workflows/README.md">Workflow Index</a></p>
+
+<sub>Project snapshots and workflow exports are documented with scope, setup guidance and validation limitations.</sub>
+
+</div>
+
+<div align="center">
+
 <img width="100%" src="https://raw.githubusercontent.com/Farhanillahiclass/Farhanillahiclass/main/assets/featured-projects-animation.svg" alt="Animated visualization of GYRUS, ILLI, Phishing URL Detector, FlowForge-AI, galaxy classification and illi-ai-professional project workflows" />
 
 <sub>Animated conceptual map of project inputs, processing stages and outputs. It illustrates project ideas and is not a live runtime monitor.</sub>
