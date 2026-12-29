@@ -61,7 +61,7 @@ Explore selected builds across local-first assistants, applied machine learning,
 <div align="center">
 
 <a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-lab">
-  <img width="100%" src="https://raw.githubusercontent.com/Farhanillahiclass/Farhanillahiclass/main/assets/ai-engineering-collection-card-v2.svg" alt="AI Engineering Collection — 17 projects, 17 n8n workflows and 5 independent public repositories">
+  <img width="100%" src="https://raw.githubusercontent.com/Farhanillahiclass/Farhanillahiclass/main/assets/ai-engineering-collection-card-v3.svg" alt="AI Engineering Collection — 17 projects, 17 n8n workflows and 5 independent public repositories">
 </a>
 
 <p>
