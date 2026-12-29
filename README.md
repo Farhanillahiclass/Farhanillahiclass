@@ -38,6 +38,8 @@ I'm Muhammad Farhan, an **AI/ML student focused on practical AI, workflow automa
 
 **Featured automation project:** [FlowForge-AI interactive n8n workflow gallery](https://farhanillahiclass.github.io/FlowForge-AI/) · [Source code](https://github.com/Farhanillahiclass/FlowForge-AI).
 
+**Explore the full collection:** [AI Engineering Collection](https://github.com/Farhanillahiclass/farhan-ai-engineering-lab) — 17 documented project snapshots and 17 n8n workflow exports, with setup notes and validation limitations.
+
 > *Analyze carefully. Build practically. Validate honestly. Improve continuously.*
 
 ## 🎯 Current Focus
@@ -113,7 +115,7 @@ A local-first Python assistant with a Flask dashboard, productivity tools, syste
 
 A machine-learning project that identifies potentially phishing URLs using URL-text features. Its repository documents evaluation, testing, and a Streamlit interface.
 
-<a href="https://github.com/Farhanillahiclass/phishing-url-detector"><img src="https://img.shields.io/badge/Explore-Repository-2563EB?style=flat&logo=github&logoColor=white" alt="Phishing URL Detector repository"></a>
+<a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-lab/tree/main/projects/phishing-url-detector"><img src="https://img.shields.io/badge/Explore-Repository-2563EB?style=flat&logo=github&logoColor=white" alt="Phishing URL Detector repository"></a>
 
 </td>
 <td width="50%" valign="top">
@@ -144,7 +146,7 @@ A modular automation library with **20 canonical n8n business workflows** across
 
 An applied ML project using SDSS DR16 data. My CV reports **99.19% accuracy** with a Random Forest classifier and identifies redshift as the most predictive feature.
 
-<a href="https://github.com/Farhanillahiclass"><img src="https://img.shields.io/badge/Explore-GitHub%20Projects-181717?style=flat&logo=github&logoColor=white" alt="Explore GitHub projects"></a>
+<a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-lab/tree/main/projects/galaxy-classification"><img src="https://img.shields.io/badge/View-Project%20Snapshot-0891B2?style=flat&logo=github&logoColor=white" alt="View Galaxy Classification project snapshot"></a>
 
 </td>
 <td width="50%" valign="top">
@@ -160,18 +162,6 @@ A published Python package for a local-first AI assistant concept, including a T
 </td>
 </tr>
 </table>
-
-## ♿ NOORIX AI — Accessibility Research Prototype
-
-<p align="center">
-<a href="https://github.com/Farhanillahiclass/NOORIX-AI"><img src="https://img.shields.io/badge/Explore-NOORIX%20AI-181717?style=for-the-badge&logo=github&logoColor=white" alt="NOORIX AI repository"></a>
-<img src="https://img.shields.io/badge/YOLO26n-Ultralytics-111F68?style=for-the-badge&logo=ultralytics&logoColor=white" alt="Ultralytics YOLO26n">
-<img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white" alt="OpenCV">
-<img src="https://img.shields.io/badge/Tesseract%20OCR-4285F4?style=for-the-badge&logo=tesseract&logoColor=white" alt="Tesseract OCR">
-<img src="https://img.shields.io/badge/ONNX-005CED?style=for-the-badge&logo=onnx&logoColor=white" alt="ONNX">
-</p>
-
-An offline-first collaborative research prototype for camera-based accessibility assistance. The repository documents YOLO26n ONNX object detection, OpenCV image processing, printed-text OCR and local speech components. Recognition output remains experimental and is not intended for safety-critical navigation.
 
 ## 🧰 Technologies & Learning Areas
 
