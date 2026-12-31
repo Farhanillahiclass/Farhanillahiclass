@@ -1,10 +1,11 @@
 <div align="center">
 
 
+<img width="100%" src="https://raw.githubusercontent.com/Farhanillahiclass/Farhanillahiclass/main/assets/profile-ai-animation.svg" alt="Animated AI, n8n automation, Python backend and machine learning visualization" />
+
+
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=2800&pause=650&color=A78BFA&center=true&vCenter=true&width=1100&height=65&lines=n8n+Automation+%26+AI+Agent+Developer;Lead+Gen+%7C+Follow-Ups+%7C+CRM+Workflows;Human-in-the-Loop+%7C+Python+%7C+AI%2FML+%7C+LLMs;Junior+Researcher+%40+MRS" alt="Animated profile introduction" />
-
-<img width="100%" src="https://raw.githubusercontent.com/Farhanillahiclass/Farhanillahiclass/main/assets/profile-ai-animation.svg" alt="Animated AI, n8n automation, Python backend and machine learning visualization" />
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0B1020,45:172554,75:312E81,100:0891B2&height=3&section=header" alt="" />
 
