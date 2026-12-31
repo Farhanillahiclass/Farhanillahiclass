@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
-<title id="title">Muhammad Farhan — AI, automation and backend engineering</title>
-<desc id="desc">Animated technical visualization with a central AI core connected to workflow automation, machine learning, Python and API nodes.</desc>
+<title id="title">Muhammad Farhan — n8n Automation and AI Agent Developer</title>
+<desc id="desc">Animated visualization of n8n workflow automation, AI agents, Python, AI and machine-learning integrations.</desc>
 <defs>
   <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#07111f"/><stop offset=".55" stop-color="#101638"/><stop offset="1" stop-color="#082a3a"/></linearGradient>
   <linearGradient id="core" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#a78bfa"/><stop offset="1" stop-color="#22d3ee"/></linearGradient>
@@ -29,12 +29,12 @@
 <path d="M0 60H1200M0 120H1200M0 180H1200M0 240H1200M0 300H1200M100 0V360M200 0V360M300 0V360M400 0V360M500 0V360M600 0V360M700 0V360M800 0V360M900 0V360M1000 0V360M1100 0V360"/>
 </g>
 <g transform="translate(64 62)">
-  <text x="0" y="0" fill="#67e8f9" font-family="Segoe UI,Arial,sans-serif" font-size="11" letter-spacing="3">BUILDING PRACTICAL INTELLIGENCE</text>
-  <text x="0" y="47" fill="#f3f6ff" font-family="Segoe UI,Arial,sans-serif" font-weight="700" font-size="29">AI • AUTOMATION • ENGINEERING</text>
-  <text x="0" y="76" fill="#a9b8d7" font-family="Segoe UI,Arial,sans-serif" font-size="14">Python · n8n workflows · machine learning · backend systems</text>
+  <text x="0" y="0" fill="#67e8f9" font-family="Segoe UI,Arial,sans-serif" font-size="11" letter-spacing="3">N8N AUTOMATION & AI AGENTS</text>
+  <text x="0" y="47" fill="#f3f6ff" font-family="Segoe UI,Arial,sans-serif" font-weight="700" font-size="29">N8N AUTOMATION • AI AGENTS</text>
+  <text x="0" y="76" fill="#a9b8d7" font-family="Segoe UI,Arial,sans-serif" font-size="14">Lead gen · follow-ups · CRM · Python · AI/ML · LLMs</text>
   <rect x="0" y="101" width="5" height="42" rx="2.5" fill="#a78bfa"/>
-  <text x="17" y="117" fill="#dce7ff" font-family="Segoe UI,Arial,sans-serif" font-size="13">Learn. Build. Validate.</text>
-  <text x="17" y="137" fill="#dce7ff" font-family="Segoe UI,Arial,sans-serif" font-size="13">Ship useful systems.</text>
+  <text x="17" y="117" fill="#dce7ff" font-family="Segoe UI,Arial,sans-serif" font-size="13">Human-in-the-loop approval.</text>
+  <text x="17" y="137" fill="#dce7ff" font-family="Segoe UI,Arial,sans-serif" font-size="13">Junior Researcher @ MRS.</text>
 </g>
 <g>
   <ellipse cx="900" cy="180" rx="205" ry="103" class="line"/>
