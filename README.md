@@ -27,8 +27,6 @@
 
 </div>
 
-**n8n Automation & AI Agent Developer | Lead Gen, Follow-Ups & CRM Workflows (Human-in-the-Loop) | Python, AI/ML & LLM Integrations | Junior Researcher @ MRS**
-
 ---
 
 ## 👋 About Me
