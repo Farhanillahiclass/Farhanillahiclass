@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,25:0B1F3A,60:123B5D,100:22D3EE&height=230&section=header&text=Muhammad%20Farhan&fontSize=48&fontColor=FFFFFF&fontAlignY=35&animation=fadeIn&desc=n8n%20Automation%20%26%20AI%20Agents%20%7C%20Lead%20Gen%20%26%20CRM%20%7C%20Human-in-the-Loop%20%7C%20Junior%20Researcher%20%40%20MRS&descAlignY=58&descSize=12" alt="Muhammad Farhan — AI, Machine Learning and Python" />
+
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=2800&pause=650&color=A78BFA&center=true&vCenter=true&width=1100&height=65&lines=n8n+Automation+%26+AI+Agent+Developer;Lead+Gen+%7C+Follow-Ups+%7C+CRM+Workflows;Human-in-the-Loop+%7C+Python+%7C+AI%2FML+%7C+LLMs;Junior+Researcher+%40+MRS" alt="Animated profile introduction" />
 
