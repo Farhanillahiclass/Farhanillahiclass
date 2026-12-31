@@ -1,5 +1,9 @@
 <div align="center">
 
+<h1>Muhammad Farhan</h1>
+
+<p><strong>n8n Automation &amp; AI Agent Developer | Lead Gen, Follow-Ups &amp; CRM Workflows (Human-in-the-Loop) | Python, AI/ML &amp; LLM Integrations | Junior Researcher @ MRS</strong></p>
+
 
 <img width="100%" src="https://raw.githubusercontent.com/Farhanillahiclass/Farhanillahiclass/main/assets/profile-ai-animation.svg" alt="Animated AI, n8n automation, Python backend and machine learning visualization" />
 
