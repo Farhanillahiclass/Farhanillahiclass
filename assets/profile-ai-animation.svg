@@ -29,11 +29,11 @@
 <path d="M0 60H1200M0 120H1200M0 180H1200M0 240H1200M0 300H1200M100 0V360M200 0V360M300 0V360M400 0V360M500 0V360M600 0V360M700 0V360M800 0V360M900 0V360M1000 0V360M1100 0V360"/>
 </g>
 <g transform="translate(64 62)">
-  <text x="0" y="0" fill="#67e8f9" font-family="Segoe UI,Arial,sans-serif" font-size="11" letter-spacing="3">N8N AUTOMATION & AI AGENTS</text>
+  <text x="0" y="0" fill="#67e8f9" font-family="Segoe UI,Arial,sans-serif" font-size="11" letter-spacing="3">N8N AUTOMATION &amp; AI AGENTS</text>
   <text x="0" y="47" fill="#f3f6ff" font-family="Segoe UI,Arial,sans-serif" font-weight="700" font-size="29">N8N AUTOMATION • AI AGENTS</text>
-  <text x="0" y="76" fill="#a9b8d7" font-family="Segoe UI,Arial,sans-serif" font-size="14">Lead gen · follow-ups · CRM · Python · AI/ML · LLMs</text>
+  <text x="0" y="76" fill="#a9b8d7" font-family="Segoe UI,Arial,sans-serif" font-size="14">Lead gen · follow-ups · CRM · Python · AI/ML · LLM integrations</text>
   <rect x="0" y="101" width="5" height="42" rx="2.5" fill="#a78bfa"/>
-  <text x="17" y="117" fill="#dce7ff" font-family="Segoe UI,Arial,sans-serif" font-size="13">Human-in-the-loop approval.</text>
+  <text x="17" y="117" fill="#dce7ff" font-family="Segoe UI,Arial,sans-serif" font-size="13">Human-in-the-loop approval &amp; review.</text>
   <text x="17" y="137" fill="#dce7ff" font-family="Segoe UI,Arial,sans-serif" font-size="13">Junior Researcher @ MRS.</text>
 </g>
 <g>
