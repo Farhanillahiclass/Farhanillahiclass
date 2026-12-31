@@ -1,8 +1,8 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,25:0B1F3A,60:123B5D,100:22D3EE&height=230&section=header&text=Muhammad%20Farhan&fontSize=48&fontColor=FFFFFF&fontAlignY=35&animation=fadeIn&desc=AI%2FML%20STUDENT%20%7C%20N8N%20AUTOMATION%20%7C%20BACKEND%20DEVELOPMENT&descAlignY=58&descSize=15" alt="Muhammad Farhan — AI, Machine Learning and Python" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,25:0B1F3A,60:123B5D,100:22D3EE&height=230&section=header&text=Muhammad%20Farhan&fontSize=48&fontColor=FFFFFF&fontAlignY=35&animation=fadeIn&desc=N8N%20AUTOMATION%20%7C%20AI%20AGENT%20DEVELOPER%20%7C%20JUNIOR%20RESEARCHER%20%40%20MRS&descAlignY=58&descSize=15" alt="Muhammad Farhan — AI, Machine Learning and Python" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2400&pause=650&color=A78BFA&center=true&vCenter=true&width=900&height=55&lines=AI+%26+Machine+Learning+Student;Building+Practical+AI+%26+Automation+Projects;Python+%7C+n8n+%7C+AI+Agents;Learn.+Build.+Validate.+Improve." alt="Animated profile introduction" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=2800&pause=650&color=A78BFA&center=true&vCenter=true&width=1100&height=65&lines=n8n+Automation+%26+AI+Agent+Developer;Lead+Gen+%7C+Follow-Ups+%7C+CRM+Workflows;Human-in-the-Loop+%7C+Python+%7C+AI%2FML+%7C+LLMs;Junior+Researcher+%40+MRS" alt="Animated profile introduction" />
 
 <img width="100%" src="https://raw.githubusercontent.com/Farhanillahiclass/Farhanillahiclass/main/assets/profile-ai-animation.svg" alt="Animated AI, n8n automation, Python backend and machine learning visualization" />
 
@@ -11,7 +11,7 @@
 <p>
 <a href="https://www.linkedin.com/in/muhammadfarhanmrs/"><img src="https://img.shields.io/badge/LinkedIn-Let's%20Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 <a href="https://www.kaggle.com/muhammadfarhanmrs"><img src="https://img.shields.io/badge/Kaggle-Explore%20Projects-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle"></a>
-<a href="https://www.youtube.com/@LetsAutomateThat_n8n"><img src="https://img.shields.io/badge/YouTube-Watch%20Demos-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"></a>
+<a href="https://www.youtube.com/@LetsAutomateThatAI"><img src="https://img.shields.io/badge/YouTube-%40LETSAUTOMATETHATAI-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"></a>
 <a href="https://github.com/Farhanillahiclass"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
 <a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-lab"><img src="https://img.shields.io/badge/Explore-AI%20Engineering%20Lab-0891B2?style=for-the-badge&logo=github&logoColor=white" alt="Explore AI Engineering Lab"></a>
 <a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-lab/stargazers"><img src="https://img.shields.io/github/stars/Farhanillahiclass/farhan-ai-engineering-lab?style=for-the-badge&logo=github&logoColor=white&label=Star%20the%20Lab&color=E3B341" alt="Star AI Engineering Lab"></a>
@@ -26,13 +26,13 @@
 
 ## 👋 About Me
 
-I'm Muhammad Farhan, an **AI/ML student focused on practical AI, workflow automation, and backend engineering**, based in Pakistan. I build and document projects that connect Python, n8n, APIs, and applied machine learning. My approach is hands-on: understand the problem, build a useful solution, validate it, and communicate its limits clearly.
+I'm Muhammad Farhan, a **n8n Automation & AI Agent Developer** and **Junior Researcher at Muslim Revive Skills (MRS)**. I build production-ready **n8n workflows and AI agents** that automate lead generation, follow-ups, and CRM syncing, with **human-in-the-loop approval** for important decisions. I also work with **Python, AI/ML, and LLM integrations** to connect practical automation with reliable software systems.
 
-- 🤖 Build modular **n8n and LLM-powered automations**, API integrations, and AI-agent workflows.
-- 🐍 Develop backend applications with **Python, Django, REST APIs, PostgreSQL, and SQLite**.
-- 🧪 Explore applied machine learning, model evaluation, and data-driven research.
-- 🔬 Contribute to technical projects and research work as a **Junior Researcher at MRS** — [visit the official MRS Platform website](https://mrsplatform.tech/).
-- 📦 Published a Python package, **illi-ai-professional**, for a local-first AI assistant project.
+- 🤖 Design production-ready **n8n workflows and AI agents** for lead generation, follow-ups, and CRM syncing.
+- 🧑‍⚖️ Add **human-in-the-loop approval** so people can review and approve important workflow actions.
+- 🐍 Integrate **Python, AI/ML, LLMs, APIs, and backend services** into practical solutions.
+- 🔬 Contribute to research and platform engineering as a **Junior Researcher at Muslim Revive Skills (MRS)** — [MRS Platform](https://mrsplatform.tech/).
+- 📦 Build local-first desktop AI tools, including **ILLI AI v1.2.8 / illi-ai-professional**.
 
 **Current focus:** building a stronger portfolio of well-documented AI and automation projects, improving software quality, and validating work with repeatable tests.
 
@@ -56,7 +56,17 @@ I'm Muhammad Farhan, an **AI/ML student focused on practical AI, workflow automa
 
 ## 🚀 Featured Projects
 
-Explore selected builds across local-first assistants, applied machine learning, workflow automation and computer vision. Each project is maintained in its own repository.
+Explore the projects below in priority order, followed by the existing visual project gallery. Each project is maintained in its own repository.
+
+### ⭐ Priority Projects
+
+1. **[FlowForge-AI](https://github.com/Farhanillahiclass/FlowForge-AI)** — 20+ importable n8n business workflows for practical automation.
+2. **[ILLI AI v1.2.8 — illi-ai-professional](https://github.com/Farhanillahiclass/illi-ai-assistant)** — local-first Python desktop assistant, Windows installer, and [PyPI package](https://pypi.org/project/illi-ai-professional/).
+3. **[GYRUS — AI Agent](https://github.com/Farhanillahiclass/gyrus-ai-agent)** — local-first voice/text desktop AI assistant.
+4. **[Galaxy, Star & Quasar Classification](https://github.com/Farhanillahiclass/farhan-ai-engineering-lab/tree/main/projects/galaxy-classification)** — SDSS DR16 machine-learning project reporting **99.19% accuracy**.
+5. **[MRS Learning Management System](https://mrsplatform.tech/)** — full-stack learning platform developed for MRS.
+
+
 
 <div align="center">
 
@@ -110,7 +120,7 @@ A local-first Python desktop assistant with Urdu/English voice and text interact
 
 <img width="100%" src="https://raw.githubusercontent.com/Farhanillahiclass/Farhanillahiclass/main/assets/illi-workflow.svg" alt="Animated ILLI flow: user command, voice or GUI, system utility" />
 
-A local-first Python assistant with a Flask dashboard, productivity tools, system monitoring, OpenCV vision support and optional YOLO26n object/person detection.
+ILLI AI **v1.2.8** is a local-first Python desktop assistant with a Windows installer, Flask dashboard, productivity tools, system monitoring, OpenCV vision support and optional YOLO26n object/person detection. The `illi-ai-professional` package is published on PyPI.
 
 <p>
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python">
@@ -173,7 +183,7 @@ An applied ML project using SDSS DR16 data. My CV reports **99.19% accuracy** wi
 
 <img width="100%" src="https://raw.githubusercontent.com/Farhanillahiclass/Farhanillahiclass/main/assets/illi-package-workflow.svg" alt="Animated Python package flow: install package, Tkinter or speech interface, local automation" />
 
-A published Python package for a local-first AI assistant concept, including a Tkinter GUI, offline speech recognition, and system-automation features.
+The **illi-ai-professional v1.2.8** PyPI package for ILLI AI, a local-first Python desktop assistant with a Windows installer, Tkinter GUI, offline speech recognition, and system-automation features.
 
 <a href="https://pypi.org/project/illi-ai-professional/"><img src="https://img.shields.io/badge/View-PyPI%20Package-3775A9?style=flat&logo=pypi&logoColor=white" alt="illi-ai-professional on PyPI"></a>
 
@@ -276,7 +286,7 @@ Generative AI Literacy (Simplilearn) · n8n: No Code AI Agent Builder (Simplilea
 
 <a href="https://www.linkedin.com/in/muhammadfarhanmrs/"><img src="https://img.shields.io/badge/LinkedIn-Muhammad%20Farhan-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn profile"></a>
 <a href="https://www.kaggle.com/muhammadfarhanmrs"><img src="https://img.shields.io/badge/Kaggle-muhammadfarhanmrs-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle profile"></a>
-<a href="https://www.youtube.com/@LetsAutomateThat_n8n"><img src="https://img.shields.io/badge/YouTube-FarhanMRSDeveloper-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube channel"></a>
+<a href="https://www.youtube.com/@LetsAutomateThat_n8n"><img src="https://img.shields.io/badge/YouTube-%40LETSAUTOMATETHATAI-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube channel"></a>
 <a href="https://mrsplatform.tech"><img src="https://img.shields.io/badge/MRS-Platform-111827?style=for-the-badge&logo=googlechrome&logoColor=white" alt="MRS Platform"></a>
 
 </div>
