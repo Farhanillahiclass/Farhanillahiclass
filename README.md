@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,25:0B1F3A,60:123B5D,100:22D3EE&height=230&section=header&text=Muhammad%20Farhan&fontSize=48&fontColor=FFFFFF&fontAlignY=35&animation=fadeIn&desc=N8N%20AUTOMATION%20%7C%20AI%20AGENT%20DEVELOPER%20%7C%20JUNIOR%20RESEARCHER%20%40%20MRS&descAlignY=58&descSize=15" alt="Muhammad Farhan — AI, Machine Learning and Python" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,25:0B1F3A,60:123B5D,100:22D3EE&height=230&section=header&text=Muhammad%20Farhan&fontSize=48&fontColor=FFFFFF&fontAlignY=35&animation=fadeIn&desc=n8n%20Automation%20%26%20AI%20Agents%20%7C%20Lead%20Gen%20%26%20CRM%20%7C%20Human-in-the-Loop%20%7C%20Junior%20Researcher%20%40%20MRS&descAlignY=58&descSize=12" alt="Muhammad Farhan — AI, Machine Learning and Python" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=2800&pause=650&color=A78BFA&center=true&vCenter=true&width=1100&height=65&lines=n8n+Automation+%26+AI+Agent+Developer;Lead+Gen+%7C+Follow-Ups+%7C+CRM+Workflows;Human-in-the-Loop+%7C+Python+%7C+AI%2FML+%7C+LLMs;Junior+Researcher+%40+MRS" alt="Animated profile introduction" />
 
@@ -11,7 +11,7 @@
 <p>
 <a href="https://www.linkedin.com/in/muhammadfarhanmrs/"><img src="https://img.shields.io/badge/LinkedIn-Let's%20Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 <a href="https://www.kaggle.com/muhammadfarhanmrs"><img src="https://img.shields.io/badge/Kaggle-Explore%20Projects-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle"></a>
-<a href="https://www.youtube.com/@LetsAutomateThatAI"><img src="https://img.shields.io/badge/YouTube-%40LETSAUTOMATETHATAI-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"></a>
+<a href="https://www.youtube.com/@LetsAutomateThatAI"><img src="https://img.shields.io/badge/YouTube-Let%27s%20Automate%20That%20%E2%80%94%20n8n%20%26%20AI-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Let’s Automate That — n8n &amp; AI YouTube channel"></a>
 <a href="https://github.com/Farhanillahiclass"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"></a>
 <a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-lab"><img src="https://img.shields.io/badge/Explore-AI%20Engineering%20Lab-0891B2?style=for-the-badge&logo=github&logoColor=white" alt="Explore AI Engineering Lab"></a>
 <a href="https://github.com/Farhanillahiclass/farhan-ai-engineering-lab/stargazers"><img src="https://img.shields.io/github/stars/Farhanillahiclass/farhan-ai-engineering-lab?style=for-the-badge&logo=github&logoColor=white&label=Star%20the%20Lab&color=E3B341" alt="Star AI Engineering Lab"></a>
@@ -288,7 +288,7 @@ Generative AI Literacy (Simplilearn) · n8n: No Code AI Agent Builder (Simplilea
 
 <a href="https://www.linkedin.com/in/muhammadfarhanmrs/"><img src="https://img.shields.io/badge/LinkedIn-Muhammad%20Farhan-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn profile"></a>
 <a href="https://www.kaggle.com/muhammadfarhanmrs"><img src="https://img.shields.io/badge/Kaggle-muhammadfarhanmrs-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle profile"></a>
-<a href="https://www.youtube.com/@LetsAutomateThatAI"><img src="https://img.shields.io/badge/YouTube-%40LETSAUTOMATETHATAI-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube channel"></a>
+<a href="https://www.youtube.com/@LetsAutomateThatAI"><img src="https://img.shields.io/badge/YOUTUBE-%40LETSAUTOMATETHATAI-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Let’s Automate That — n8n &amp; AI (@LetsAutomateThatAI)"></a>
 <a href="https://mrsplatform.tech"><img src="https://img.shields.io/badge/MRS-Platform-111827?style=for-the-badge&logo=googlechrome&logoColor=white" alt="MRS Platform"></a>
 
 </div>
